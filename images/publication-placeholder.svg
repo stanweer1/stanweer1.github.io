@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240" role="img" aria-labelledby="title description">
+  <title id="title">Publication figure placeholder</title>
+  <desc id="description">Replace this placeholder with a representative figure from the publication.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#5e42a6"/>
+      <stop offset="1" stop-color="#b74e91"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" rx="12" fill="url(#background)"/>
+  <rect x="44" y="34" width="272" height="172" rx="8" fill="#312450" fill-opacity=".72"/>
+  <path d="M75 165h210M91 150l43-42 38 25 43-57 43 23" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <circle cx="134" cy="108" r="6" fill="#fff"/>
+  <circle cx="172" cy="133" r="6" fill="#fff"/>
+  <circle cx="215" cy="76" r="6" fill="#fff"/>
+  <circle cx="258" cy="99" r="6" fill="#fff"/>
+  <text x="180" y="190" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle">Replace with publication figure</text>
+</svg>

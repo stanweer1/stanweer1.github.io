@@ -8,6 +8,37 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<link rel="icon" type="image/png" sizes="32x32" href="images/ST.png">
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+			.publication-item {
+				align-items: center;
+				display: flex;
+				gap: 1.5em;
+				justify-content: space-between;
+			}
+			.publication-details {
+				flex: 1;
+				min-width: 0;
+			}
+			.publication-figure {
+				border-radius: 0.25em;
+				flex: 0 0 12em;
+				height: 8em;
+				object-fit: cover;
+				width: 12em;
+			}
+			@media screen and (max-width: 736px) {
+				.publication-item {
+					align-items: stretch;
+					flex-direction: column;
+				}
+				.publication-figure {
+					flex-basis: auto;
+					height: auto;
+					max-width: 100%;
+					width: 100%;
+				}
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
@@ -29,34 +60,38 @@
 					<section id="main" class="wrapper">
 						<div class="inner">
 							<h1 class="major">Publications</h1>
+							<h2>2027</h2>
+							<ul class="alt">
+								<li class="publication-item"><div class="publication-details"><strong>P-Bifurcations in Stochastic Flutter Model Under Common Gust Perturbations.</strong> S Tanweer, FA Khasawneh. Accepted to <em>AIAA SciTech 2027</em>; to appear in the proceedings. <a href="https://arxiv.org/abs/2512.14678">Preprint</a></div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for P-Bifurcations in Stochastic Flutter Model Under Common Gust Perturbations"></li>
+							</ul>
+
 							<h2>2026</h2>
 							<ul class="alt">
-								<li><strong><a href="https://arxiv.org/abs/2504.13215">Use of Topological Data Analysis for the Detection of Phenomenological Bifurcations in Stochastic Epidemiological Models.</a></strong> S Tanweer, K Mamis, FA Khasawneh. <em>Mathematical Biosciences</em> 402, 109810.</li>
-								<li><strong>Topological Signatures of ReLU Neural Network Activation Patterns.</strong> V Bosca, T Rask, S Tanweer, AR Tawfeek, B Stone. <em>Proceedings of the 1st Conference on Topology, Algebra, and Geometry in Data …</em> <a href="https://arxiv.org/abs/2510.12700">Preprint</a></li>
-								<li><strong>Unsupervised Learning of Density Estimates with Topological Optimization.</strong> S Tanweer, FA Khasawneh. <em>International Conference on Pattern Recognition</em>, 334-347.</li>
-								<li><strong>Detecting Stochasticity in Discrete Signals via Nonparametric Excursion Theorem.</strong> S Tanweer, FA Khasawneh. <em>Chaos</em> 36 (5).</li>
-								<li><strong><a href="https://arxiv.org/abs/2604.11971">Classification of Epileptic iEEG using Topological Machine Learning.</a></strong> S Tanweer, NP Subramaniyam, FA Khasawneh. arXiv:2604.11971.</li>
-								<li><strong><a href="https://arxiv.org/abs/2601.04559">Asymmetrically Weighted Dowker Persistence and Applications in Dynamical Systems.</a></strong> T Timofeyev, C Potvin, B Jones, KM Kurianski, M Lopez, S Tanweer. arXiv:2601.04559.</li>
-								<li><strong>Analyzing Stochastic Time Series and Dynamical Systems with Topology, Stochastic Theory and Machine Learning.</strong> S Tanweer. PhD dissertation, Michigan State University.</li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://arxiv.org/abs/2504.13215">Use of Topological Data Analysis for the Detection of Phenomenological Bifurcations in Stochastic Epidemiological Models.</a></strong> S Tanweer, K Mamis, FA Khasawneh. <em>Mathematical Biosciences</em> 402, 109810.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Use of Topological Data Analysis for the Detection of Phenomenological Bifurcations in Stochastic Epidemiological Models"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://proceedings.mlr.press/v321/bosca26a.html">Topological Signatures of ReLU Neural Network Activation Patterns.</a></strong> V Bosca, T Rask, S Tanweer, AR Tawfeek, B Stone. <em>Proceedings of Machine Learning Research</em> 321.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Topological Signatures of ReLU Neural Network Activation Patterns"></li>
+								<li class="publication-item"><div class="publication-details"><strong>Unsupervised Learning of Density Estimates with Topological Optimization.</strong> S Tanweer, FA Khasawneh. <em>International Conference on Pattern Recognition</em>, 334-347.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Unsupervised Learning of Density Estimates with Topological Optimization"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://doi.org/10.1063/5.0324348">Detecting Stochasticity in Discrete Signals via Nonparametric Excursion Theorem.</a></strong> S Tanweer, FA Khasawneh. <em>Chaos</em> 36 (5).</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Detecting Stochasticity in Discrete Signals via Nonparametric Excursion Theorem"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://arxiv.org/abs/2604.11971">Classification of Epileptic iEEG using Topological Machine Learning.</a></strong> S Tanweer, NP Subramaniyam, FA Khasawneh. arXiv:2604.11971.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Classification of Epileptic iEEG using Topological Machine Learning"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://arxiv.org/abs/2601.04559">Asymmetrically Weighted Dowker Persistence and Applications in Dynamical Systems.</a></strong> T Timofeyev, C Potvin, B Jones, KM Kurianski, M Lopez, S Tanweer. arXiv:2601.04559.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Asymmetrically Weighted Dowker Persistence and Applications in Dynamical Systems"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://d.lib.msu.edu/etd/53034">Analyzing Stochastic Time Series and Dynamical Systems with Topology, Stochastic Theory and Machine Learning.</a></strong> S Tanweer. PhD dissertation, Michigan State University.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Analyzing Stochastic Time Series and Dynamical Systems with Topology, Stochastic Theory and Machine Learning"></li>
 							</ul>
 
 							<h2>2025</h2>
 							<ul class="alt">
-								<li><strong><a href="https://joss.theoj.org/papers/10.21105/joss.07243.pdf">Teaspoon: A Python Package for Topological Signal Processing.</a></strong> FA Khasawneh, E Munch, D Barnes, MM Chumley, İ Güzel, AD Myers, et al. <em>Journal of Open Source Software</em> 10 (107), 7243.</li>
-								<li><strong><a href="https://arxiv.org/abs/2512.14678">P-Bifurcations in Stochastic Flutter Model Under Common Gust Perturbations.</a></strong> S Tanweer, FA Khasawneh. arXiv:2512.14678.</li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://joss.theoj.org/papers/10.21105/joss.07243.pdf">Teaspoon: A Python Package for Topological Signal Processing.</a></strong> FA Khasawneh, E Munch, D Barnes, MM Chumley, İ Güzel, AD Myers, et al. <em>Journal of Open Source Software</em> 10 (107), 7243.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Teaspoon: A Python Package for Topological Signal Processing"></li>
 							</ul>
 
 							<h2>2024</h2>
 							<ul class="alt">
-								<li><strong><a href="https://link.springer.com/article/10.1007/s11071-024-09289-1">A Topological Framework for Identifying Phenomenological Bifurcations in Stochastic Dynamical Systems.</a></strong> S Tanweer, FA Khasawneh, E Munch, J R. Tempelman. <em>Nonlinear Dynamics</em> 112 (6), 4687-4703. <a href="documents/TDA_for_Stochastic_Bifurcations_Poster.pdf">Poster</a></li>
-								<li><strong><a href="https://www.aimsciences.org/article/doi/10.3934/fods.2024006?viewType=HTML">Robust Zero-crossings Detection in Noisy Signals using Topological Signal Processing.</a></strong> S Tanweer, FA Khasawneh, E Munch. <em>Foundations of Data Science</em> 6 (2), 154-171. <a href="documents/Zero_Crossing_Detection_Poster.pdf">Poster</a></li>
-								<li><strong><a href="https://www.sciencedirect.com/science/article/pii/S0266892024000560">Topological Detection of Phenomenological Bifurcations with Unreliable Kernel Density Estimates.</a></strong> S Tanweer, FA Khasawneh. <em>Probabilistic Engineering Mechanics</em> 76, 103634.</li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://link.springer.com/article/10.1007/s11071-024-09289-1">A Topological Framework for Identifying Phenomenological Bifurcations in Stochastic Dynamical Systems.</a></strong> S Tanweer, FA Khasawneh, E Munch, J R. Tempelman. <em>Nonlinear Dynamics</em> 112 (6), 4687-4703. <a href="documents/TDA_for_Stochastic_Bifurcations_Poster.pdf">Poster</a></div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for A Topological Framework for Identifying Phenomenological Bifurcations in Stochastic Dynamical Systems"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://www.aimsciences.org/article/doi/10.3934/fods.2024006?viewType=HTML">Robust Zero-crossings Detection in Noisy Signals using Topological Signal Processing.</a></strong> S Tanweer, FA Khasawneh, E Munch. <em>Foundations of Data Science</em> 6 (2), 154-171. <a href="documents/Zero_Crossing_Detection_Poster.pdf">Poster</a></div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Robust Zero-crossings Detection in Noisy Signals using Topological Signal Processing"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://www.sciencedirect.com/science/article/pii/S0266892024000560">Topological Detection of Phenomenological Bifurcations with Unreliable Kernel Density Estimates.</a></strong> S Tanweer, FA Khasawneh. <em>Probabilistic Engineering Mechanics</em> 76, 103634.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Topological Detection of Phenomenological Bifurcations with Unreliable Kernel Density Estimates"></li>
 							</ul>
 
 							<h2>2021</h2>
 							<ul class="alt">
-								<li><strong><a href="https://www.mdpi.com/1424-8220/21/16/5498">Nonlinear Guided Wave Tomography for Detection and Evaluation of Early-Life Material Degradation in Plates.</a></strong> C Zhao, S Tanweer, J Li, M Lin, X Zhang, Y Liu. <em>Sensors</em> 21 (16), 5498.</li>
-								<li><strong><a href="https://drive.google.com/file/d/1E37JMmE4eFKJrLkSz5wYyOKMk_BvsnCa/view">Early Fatigue Damage Evaluation of Nonlinear Guided Wave Imaging in Hyperelastic Materials.</a></strong> C Zhao, S Tanweer, J Li, M Lin, X Zhang, Y Liu. <em>Quantitative Nondestructive Evaluation</em> 85529, V001T11A009.</li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://www.mdpi.com/1424-8220/21/16/5498">Nonlinear Guided Wave Tomography for Detection and Evaluation of Early-Life Material Degradation in Plates.</a></strong> C Zhao, S Tanweer, J Li, M Lin, X Zhang, Y Liu. <em>Sensors</em> 21 (16), 5498.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Nonlinear Guided Wave Tomography for Detection and Evaluation of Early-Life Material Degradation in Plates"></li>
+								<li class="publication-item"><div class="publication-details"><strong><a href="https://drive.google.com/file/d/1E37JMmE4eFKJrLkSz5wYyOKMk_BvsnCa/view">Early Fatigue Damage Evaluation of Nonlinear Guided Wave Imaging in Hyperelastic Materials.</a></strong> C Zhao, S Tanweer, J Li, M Lin, X Zhang, Y Liu. <em>Quantitative Nondestructive Evaluation</em> 85529, V001T11A009.</div><img class="publication-figure" src="images/publication-placeholder.svg" alt="Placeholder figure for Early Fatigue Damage Evaluation of Nonlinear Guided Wave Imaging in Hyperelastic Materials"></li>
 							</ul>
 						</div>
 					</section>
